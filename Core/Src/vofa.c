@@ -101,7 +101,8 @@ void VOFA_Process(void)
                     printf("PWM_BASE = %d\r\n", g_PWM_BASE);
                     break;
                 case 'S':
-                    if (ival < 1)   ival = 1;
+      
+                if (ival < 1)   ival = 1;
                     if (ival > 500) ival = 500;
                     g_PWM_SLEW_RATE = ival;
                     printf("SLEW_RATE = %d\r\n", g_PWM_SLEW_RATE);
